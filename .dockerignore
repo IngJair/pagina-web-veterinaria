@@ -1,0 +1,10 @@
+.git
+.github
+.env
+.scannerwork
+.phpunit.result.cache
+composer.phar
+node_modules
+vendor
+storage/logs/*.log
+
